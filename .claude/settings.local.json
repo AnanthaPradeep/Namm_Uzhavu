@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ' *)",
+      "Bash(Out-File -FilePath \"C:\\\\Users\\\\PRADI\\\\Downloads\\\\learn\\\\Namm_Uzhavu\\\\notes\\\\extracted.txt\" -Encoding utf8)"
+    ]
+  }
+}
